@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Cửa hàng công nghệ hàng đầu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <div class="logo-text">Tech<span>Shop</span></div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul id="main-menu">
+                    <li><a href="#"><i class="fas fa-home"></i> Trang chủ</a></li>
+                    <li><a href="#products"><i class="fas fa-box-open"></i> Sản phẩm</a></li>
+                    <li><a href="#about"><i class="fas fa-info-circle"></i> Giới thiệu</a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> Liên hệ</a></li>
+                    <li><a href="#" id="login-link"><i class="fas fa-sign-in-alt"></i> Đăng nhập</a></li>
+                    <li><a href="#" id="register-link"><i class="fas fa-user-plus"></i> Đăng ký</a></li>
+                </ul>
+                
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="cart-icon">
+                    <a href="#cart"><i class="fas fa-shopping-cart"></i></a>
+                    <span class="cart-count">3</span>
+                </div>
+                
+                <div class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#products">Sản phẩm</a></li>
+                <li>Laptop & Máy tính</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slider -->
+    <div class="slider">
+        <div class="slides" id="slides">
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="slide-content">
+                    <h2>Laptop Mới Nhất 2023</h2>
+                    <p>Khám phá những mẫu laptop mới nhất với công nghệ tiên tiến, hiệu năng vượt trội</p>
+                    <a href="#products" class="btn">Xem ngay</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="slide-content">
+                    <h2>Phụ Kiện Công Nghệ</h2>
+                    <p>Chuột, bàn phím, tai nghe và nhiều phụ kiện công nghệ cao cấp khác</p>
+                    <a href="#products" class="btn">Mua ngay</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="slide-content">
+                    <h2>Giảm Giá Lên Đến 50%</h2>
+                    <p>Cơ hội mua sắm với giá tốt nhất trong tháng, nhiều ưu đãi hấp dẫn</p>
+                    <a href="#products" class="btn btn-accent">Khám phá ưu đãi</a>
+                </div>
+            </div>
+        </div>
+        
+        <button class="slide-btn prev-btn" id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="slide-btn next-btn" id="next-btn"><i class="fas fa-chevron-right"></i></button>
+        
+        <div class="slider-controls" id="slider-dots">
+            <div class="slider-dot active"></div>
+            <div class="slider-dot"></div>
+            <div class="slider-dot"></div>
+        </div>
+    </div>
+
+    <!-- Nội dung chính -->
+    <div class="container main-content">
+        <main class="content">
+            <!-- Sản phẩm -->
+            <section id="products">
+                <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+                <div class="products">
+                    <div class="product animate">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Laptop Dell XPS 13">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Laptop Dell XPS 13</h3>
+                            <p class="product-description">Laptop siêu mỏng nhẹ, màn hình InfinityEdge, hiệu năng mạnh mẽ</p>
+                            <div class="product-price">25.990.000đ <span>29.990.000đ</span></div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart" data-id="1">Thêm vào giỏ</button>
+                                <button class="btn btn-accent">Mua ngay</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product animate">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="MacBook Pro M2">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">MacBook Pro M2</h3>
+                            <p class="product-description">Chip Apple M2, màn hình Liquid Retina XDR, thời lượng pin lên đến 20 giờ</p>
+                            <div class="product-price">42.990.000đ <span>45.990.000đ</span></div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart" data-id="2">Thêm vào giỏ</button>
+                                <button class="btn btn-accent">Mua ngay</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product animate">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Microsoft Surface Pro 8">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Microsoft Surface Pro 8</h3>
+                            <p class="product-description">Máy tính bảng 2 trong 1, màn hình 13 inch, bút Surface Pen đi kèm</p>
+                            <div class="product-price">28.490.000đ</div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart" data-id="3">Thêm vào giỏ</button>
+                                <button class="btn btn-accent">Mua ngay</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product animate">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Tai nghe Sony WH-1000XM4">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Tai nghe Sony WH-1000XM4</h3>
+                            <p class="product-description">Tai nghe chống ồn tốt nhất, thời lượng pin 30 giờ, chất âm cao cấp</p>
+                            <div class="product-price">7.990.000đ <span>8.990.000đ</span></div>
+                            <div class="product-actions">
+                                <button class="btn add-to-cart" data-id="4">Thêm vào giỏ</button>
+                                <button class="btn btn-accent">Mua ngay</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Media -->
+            <section id="media">
+                <h2 class="section-title">Video & Bản đồ</h2>
+                <div class="media-container">
+                    <div class="media-item">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <div class="media-caption">
+                            <h3>Giới thiệu sản phẩm mới</h3>
+                            <p>Xem video giới thiệu về dòng sản phẩm công nghệ mới nhất của chúng tôi</p>
+                        </div>
+                    </div>
+                    
+                    <div class="media-item">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.096866459347!2d105.78010841540278!3d21.02876689315335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab4cd0c66f05%3A0xea31563511af2e54!2zNTggUC4gxJDhu4tuaCBDaMOtbmgsIEhvw6BuIEtp4buBdSwgSMOgIE7hu5lpLCBIw6AgTuG7mWksIFZp4buHdCBOYW0!5e0!3m2!1svi!2s!4v1647853332435!5m2!1svi!2s" allowfullscreen="" loading="lazy"></iframe>
+                        <div class="media-caption">
+                            <h3>Cửa hàng của chúng tôi</h3>
+                            <p>Địa chỉ: 58 P. Trần Nhật Duật, Hàng Bột, Đống Đa, Hà Nội</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Form đăng nhập -->
+            <div id="login-form-container" class="form-container" style="display: none;">
+                <h2 class="form-title">Đăng Nhập</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" placeholder="Nhập email của bạn" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="login-password">Mật khẩu</label>
+                        <input type="password" id="login-password" placeholder="Nhập mật khẩu" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn" style="width: 100%;">Đăng nhập</button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p>Chưa có tài khoản? <a href="#" id="switch-to-register">Đăng ký ngay</a></p>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Form đăng ký -->
+            <div id="register-form-container" class="form-container" style="display: none;">
+                <h2 class="form-title">Đăng Ký Tài Khoản</h2>
+                <form id="register-form">
+                    <div class="form-group">
+                        <label for="register-name">Họ và tên</label>
+                        <input type="text" id="register-name" placeholder="Nhập họ và tên" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-email">Email</label>
+                        <input type="email" id="register-email" placeholder="Nhập email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-phone">Số điện thoại</label>
+                        <input type="tel" id="register-phone" placeholder="Nhập số điện thoại" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-password">Mật khẩu</label>
+                        <input type="password" id="register-password" placeholder="Nhập mật khẩu" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-confirm-password">Xác nhận mật khẩu</label>
+                        <input type="password" id="register-confirm-password" placeholder="Nhập lại mật khẩu" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn" style="width: 100%;">Đăng ký</button>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p>Đã có tài khoản? <a href="#" id="switch-to-login">Đăng nhập ngay</a></p>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Giỏ hàng -->
+            <div id="cart" class="cart-container" style="display: none;">
+                <h2 class="section-title">Giỏ Hàng Của Bạn</h2>
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Giá</th>
+                            <th>Số lượng</th>
+                            <th>Tổng</th>
+                            <th>Xóa</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-items">
+                        <!-- Sản phẩm sẽ được thêm vào đây bằng JavaScript -->
+                    </tbody>
+                </table>
+                
+                <div class="cart-summary">
+                    <h3>Tổng cộng: <span class="cart-total">0đ</span></h3>
+                    <p>Phí vận chuyển sẽ được tính ở bước thanh toán</p>
+                    <button class="btn btn-accent" style="width: 100%; margin-top: 20px;">Thanh toán</button>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3 class="sidebar-title">Danh mục sản phẩm</h3>
+                <ul class="categories">
+                    <li><a href="#">Laptop & Máy tính</a></li>
+                    <li><a href="#">Điện thoại & Tablet</a></li>
+                    <li><a href="#">Phụ kiện máy tính</a></li>
+                    <li><a href="#">Thiết bị mạng</a></li>
+                    <li><a href="#">Thiết bị lưu trữ</a></li>
+                    <li><a href="#">Phần mềm & Bản quyền</a></li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-widget">
+                <h3 class="sidebar-title">Bài viết mới</h3>
+                <ul class="recent-posts">
+                    <li><a href="#">Top 5 laptop tốt nhất cho sinh viên 2023</a></li>
+                    <li><a href="#">Hướng dẫn chọn mua tai nghe phù hợp</a></li>
+                    <li><a href="#">Công nghệ màn hình OLED có gì đặc biệt?</a></li>
+                    <li><a href="#">Bảo vệ thiết bị điện tử trong mùa mưa</a></li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-widget">
+                <h3 class="sidebar-title">Tags phổ biến</h3>
+                <div class="tags">
+                    <a href="#" class="tag">laptop</a>
+                    <a href="#" class="tag">iphone</a>
+                    <a href="#" class="tag">samsung</a>
+                    <a href="#" class="tag">phụ kiện</a>
+                    <a href="#" class="tag">giảm giá</a>
+                    <a href="#" class="tag">công nghệ</a>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Tiện ích -->
+    <section class="utilities">
+        <div class="container">
+            <div class="utilities-grid">
+                <div class="utility">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Miễn phí vận chuyển</h3>
+                    <p>Cho đơn hàng từ 1.000.000đ</p>
+                </div>
+                
+                <div class="utility">
+                    <i class="fas fa-sync-alt"></i>
+                    <h3>Đổi trả trong 30 ngày</h3>
+                    <p>Hoàn tiền 100% nếu có lỗi</p>
+                </div>
+                
+                <div class="utility">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Bảo hành chính hãng</h3>
+                    <p>Bảo hành từ 12-24 tháng</p>
+                </div>
+                
+                <div class="utility">
+                    <i class="fas fa-headset"></i>
+                    <h3>Hỗ trợ 24/7</h3>
+                    <p>Hotline: 1900 1234</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Đăng ký nhận tin khuyến mãi</h2>
+            <p class="cta-description">Nhận thông báo về sản phẩm mới, khuyến mãi đặc biệt và nhiều ưu đãi hấp dẫn khác</p>
+            <form id="newsletter-form">
+                <div style="display: flex; max-width: 500px; margin: 0 auto;">
+                    <input type="email" placeholder="Nhập email của bạn" style="flex: 1; padding: 15px; border: none; border-radius: 4px 0 0 4px;">
+                    <button type="submit" class="btn" style="border-radius: 0 4px 4px 0;">Đăng ký</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title">TechShop</h3>
+                    <p>Chuyên cung cấp các sản phẩm công nghệ chính hãng, giá tốt nhất thị trường với dịch vụ khách hàng tận tâm.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Liên kết nhanh</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Trang chủ</a></li>
+                        <li><a href="#products">Sản phẩm</a></li>
+                        <li><a href="#about">Giới thiệu</a></li>
+                        <li><a href="#contact">Liên hệ</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Thông tin liên hệ</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 58 P. Trần Nhật Duật, Hàng Bột, Đống Đa, Hà Nội</li>
+                        <li><i class="fas fa-phone"></i> 1900 1234</li>
+                        <li><i class="fas fa-envelope"></i> info@techshop.vn</li>
+                        <li><i class="fas fa-clock"></i> 8:00 - 22:00 (T2 - CN)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 TechShop. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <h3>Trợ lý TechShop</h3>
+                <button class="chatbot-close" id="chatbot-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="message bot-message">
+                    <div class="message-content">Xin chào! Tôi có thể giúp gì cho bạn?</div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbot-input" placeholder="Nhập câu hỏi của bạn...">
+                <button id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chatbot-btn" id="chatbot-btn">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <script>
+        // DOM Elements
+        const header = document.getElementById('header');
+        const mainMenu = document.getElementById('main-menu');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const loginLink = document.getElementById('login-link');
+        const registerLink = document.getElementById('register-link');
+        const loginFormContainer = document.getElementById('login-form-container');
+        const registerFormContainer = document.getElementById('register-form-container');
+        const switchToRegister = document.getElementById('switch-to-register');
+        const switchToLogin = document.getElementById('switch-to-login');
+        const cartContainer = document.getElementById('cart');
+        const searchInput = document.getElementById('search-input');
+        const searchBtn = document.getElementById('search-btn');
+        const cartCount = document.querySelector('.cart-count');
+        const addToCartButtons = document.querySelectorAll('.add-to-cart');
+        const cartItems = document.getElementById('cart-items');
+        const cartTotal = document.querySelector('.cart-total');
+        const slides = document.getElementById('slides');
+        const sliderDots = document.querySelectorAll('.slider-dot');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const chatbotBtn = document.getElementById('chatbot-btn');
+        const chatbotWindow = document.getElementById('chatbot-window');
+        const chatbotClose = document.getElementById('chatbot-close');
+        const chatbotInput = document.getElementById('chatbot-input');
+        const chatbotSend = document.getElementById('chatbot-send');
+        const chatbotMessages = document.getElementById('chatbot-messages');
+        
+        // Biến toàn cục
+        let currentSlide = 0;
+        let cart = [];
+        let slideInterval;
+        
+        // Menu dính khi cuộn
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('sticky');
+            } else {
+                header.classList.remove('sticky');
+            }
+        });
+        
+        // Menu di động
+        mobileMenuBtn.addEventListener('click', () => {
+            mainMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Hiển thị form đăng nhập
+        loginLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginFormContainer.style.display = 'block';
+            registerFormContainer.style.display = 'none';
+            cartContainer.style.display = 'none';
+            
+            // Ẩn các phần khác
+            document.querySelectorAll('.content > section').forEach(section => {
+                section.style.display = 'none';
+            });
+        });
+        
+        // Hiển thị form đăng ký
+        registerLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            registerFormContainer.style.display = 'block';
+            loginFormContainer.style.display = 'none';
+            cartContainer.style.display = 'none';
+            
+            // Ẩn các phần khác
+            document.querySelectorAll('.content > section').forEach(section => {
+                section.style.display = 'none';
+            });
+        });
+        
+        // Chuyển sang form đăng ký
+        switchToRegister.addEventListener('click', (e) => {
+            e.preventDefault();
+            registerFormContainer.style.display = 'block';
+            loginFormContainer.style.display = 'none';
+        });
+        
+        // Chuyển sang form đăng nhập
+        switchToLogin.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginFormContainer.style.display = 'block';
+            registerFormContainer.style.display = 'none';
+        });
+        
+        // Xử lý form đăng nhập
+        document.getElementById('login-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('login-email').value;
+            const password = document.getElementById('login-password').value;
+            
+            // Giả lập đăng nhập thành công
+            alert(`Đăng nhập thành công với email: ${email}`);
+            loginFormContainer.style.display = 'none';
+            
+            // Hiển thị lại các phần
+            document.querySelectorAll('.content > section').forEach(section => {
+                section.style.display = 'block';
+            });
+        });
+        
+        // Xử lý form đăng ký
+        document.getElementById('register-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('register-name').value;
+            const email = document.getElementById('register-email').value;
+            const phone = document.getElementById('register-phone').value;
+            const password = document.getElementById('register-password').value;
+            const confirmPassword = document.getElementById('register-confirm-password').value;
+            
+            if (password !== confirmPassword) {
+                alert('Mật khẩu xác nhận không khớp!');
+                return;
+            }
+            
+            // Giả lập đăng ký thành công
+            alert(`Đăng ký thành công! Chào mừng ${name} đến với TechShop`);
+            registerFormContainer.style.display = 'none';
+            
+            // Hiển thị lại các phần
+            document.querySelectorAll('.content > section').forEach(section => {
+                section.style.display = 'block';
+            });
+        });
+        
+        // Tìm kiếm
+        searchBtn.addEventListener('click', () => {
+            const query = searchInput.value.trim();
+            if (query) {
+                alert(`Đang tìm kiếm: ${query}`);
+                // Trong thực tế, bạn sẽ gửi yêu cầu tìm kiếm đến server
+            }
+        });
+        
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                searchBtn.click();
+            }
+        });
+        
+        // Slider
+        function showSlide(n) {
+            // Đảm bảo chỉ số slide hợp lệ
+            if (n >= sliderDots.length) currentSlide = 0;
+            else if (n < 0) currentSlide = sliderDots.length - 1;
+            else currentSlide = n;
+            
+            // Di chuyển slides
+            slides.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            // Cập nhật dots
+            sliderDots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+        
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+        
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+        
+        // Sự kiện cho slider
+        prevBtn.addEventListener('click', prevSlide);
+        nextBtn.addEventListener('click', nextSlide);
+        
+        // Sự kiện cho dots
+        sliderDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+                resetSlideInterval();
+            });
+        });
+        
+        // Tự động chuyển slide
+        function startSlideInterval() {
+            slideInterval = setInterval(nextSlide, 5000);
+        }
+        
+        function resetSlideInterval() {
+            clearInterval(slideInterval);
+            startSlideInterval();
+        }
+        
+        // Khởi động slider
+        startSlideInterval();
+        
+        // Giỏ hàng
+        function updateCart() {
+            // Cập nhật số lượng trên icon giỏ hàng
+            const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            
+            // Cập nhật giao diện giỏ hàng
+            cartItems.innerHTML = '';
+            let totalPrice = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                totalPrice += itemTotal;
+                
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>
+                        <div style="display: flex; align-items: center;">
+                            <img src="${item.image}" alt="${item.name}" class="cart-item-img">
+                            <div style="margin-left: 10px;">
+                                <strong>${item.name}</strong>
+                                <p style="font-size: 0.9rem; color: #666;">${item.description}</p>
+                            </div>
+                        </div>
+                    </td>
+                    <td>${item.price.toLocaleString()}đ</td>
+                    <td>
+                        <input type="number" class="quantity-input" value="${item.quantity}" min="1" data-id="${item.id}">
+                    </td>
+                    <td>${itemTotal.toLocaleString()}đ</td>
+                    <td><button class="btn remove-from-cart" data-id="${item.id}">Xóa</button></td>
+                `;
+                
+                cartItems.appendChild(row);
+            });
+            
+            // Cập nhật tổng tiền
+            cartTotal.textContent = `${totalPrice.toLocaleString()}đ`;
+            
+            // Thêm sự kiện cho các input số lượng mới
+            document.querySelectorAll('.quantity-input').forEach(input => {
+                input.addEventListener('change', function() {
+                    const id = parseInt(this.dataset.id);
+                    const newQuantity = parseInt(this.value);
+                    
+                    if (newQuantity > 0) {
+                        updateCartItem(id, newQuantity);
+                    }
+                });
+            });
+            
+            // Thêm sự kiện cho các nút xóa
+            document.querySelectorAll('.remove-from-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const id = parseInt(this.dataset.id);
+                    removeFromCart(id);
+                });
+            });
+        }
+        
+        function addToCart(id, name, price, description, image) {
+            // Kiểm tra xem sản phẩm đã có trong giỏ hàng chưa
+            const existingItem = cart.find(item => item.id === id);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    id: id,
+                    name: name,
+                    price: price,
+                    description: description,
+                    image: image,
+                    quantity: 1
+                });
+            }
+            
+            updateCart();
+            alert(`Đã thêm ${name} vào giỏ hàng!`);
+        }
+        
+        function updateCartItem(id, quantity) {
+            const item = cart.find(item => item.id === id);
+            if (item) {
+                item.quantity = quantity;
+                updateCart();
+            }
+        }
+        
+        function removeFromCart(id) {
+            cart = cart.filter(item => item.id !== id);
+            updateCart();
+        }
+        
+        // Sự kiện thêm vào giỏ hàng
+        addToCartButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const id = parseInt(this.dataset.id);
+                const productElement = this.closest('.product');
+                const name = productElement.querySelector('.product-title').textContent;
+                const priceText = productElement.querySelector('.product-price').textContent;
+                const price = parseInt(priceText.replace(/\D/g, ''));
+                const description = productElement.querySelector('.product-description').textContent;
+                const image = productElement.querySelector('.product-img img').src;
+                
+                addToCart(id, name, price, description, image);
+            });
+        });
+        
+        // Sự kiện click vào icon giỏ hàng
+        document.querySelector('.cart-icon a').addEventListener('click', (e) => {
+            e.preventDefault();
+            cartContainer.style.display = 'block';
+            loginFormContainer.style.display = 'none';
+            registerFormContainer.style.display = 'none';
+            
+            // Ẩn các phần khác
+            document.querySelectorAll('.content > section').forEach(section => {
+                section.style.display = 'none';
+            });
+        });
+        
+        // Chatbot
+        chatbotBtn.addEventListener('click', () => {
+            chatbotWindow.style.display = 'flex';
+            chatbotBtn.style.display = 'none';
+        });
+        
+        chatbotClose.addEventListener('click', () => {
+            chatbotWindow.style.display = 'none';
+            chatbotBtn.style.display = 'block';
+        });
+        
+        // Gửi tin nhắn chatbot
+        function sendMessage() {
+            const message = chatbotInput.value.trim();
+            if (message) {
+                // Thêm tin nhắn của người dùng
+                addMessage(message, 'user');
+                chatbotInput.value = '';
+                
+                // Phản hồi của chatbot (giả lập)
+                setTimeout(() => {
+                    let response;
+                    if (message.toLowerCase().includes('chào') || message.toLowerCase().includes('hello')) {
+                        response = 'Xin chào! Tôi có thể giúp gì cho bạn?';
+                    } else if (message.toLowerCase().includes('giá') || message.toLowerCase().includes('giảm giá')) {
+                        response = 'Hiện tại chúng tôi đang có nhiều chương trình giảm giá lên đến 50%. Bạn có thể xem chi tiết tại trang sản phẩm.';
+                    } else if (message.toLowerCase().includes('đặt hàng') || message.toLowerCase().includes('mua')) {
+                        response = 'Để đặt hàng, bạn vui lòng thêm sản phẩm vào giỏ hàng và tiến hành thanh toán.';
+                    } else if (message.toLowerCase().includes('vận chuyển') || message.toLowerCase().includes('ship')) {
+                        response = 'Chúng tôi miễn phí vận chuyển cho đơn hàng từ 1.000.000đ. Thời gian giao hàng từ 2-5 ngày tùy khu vực.';
+                    } else if (message.toLowerCase().includes('bảo hành')) {
+                        response = 'Tất cả sản phẩm tại TechShop đều được bảo hành chính hãng từ 12-24 tháng.';
+                    } else {
+                        response = 'Xin lỗi, tôi chưa hiểu câu hỏi của bạn. Vui lòng liên hệ hotline 1900 1234 để được hỗ trợ trực tiếp.';
+                    }
+                    
+                    addMessage(response, 'bot');
+                }, 1000);
+            }
+        }
+        
+        chatbotSend.addEventListener('click', sendMessage);
+        
+        chatbotInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+        
+        function addMessage(text, sender) {
+            const messageDiv = document.createElement('div');
+            messageDiv.classList.add('message', `${sender}-message`);
+            
+            const messageContent = document.createElement('div');
+            messageContent.classList.add('message-content');
+            messageContent.textContent = text;
+            
+            messageDiv.appendChild(messageContent);
+            chatbotMessages.appendChild(messageDiv);
+            
+            // Cuộn xuống tin nhắn mới nhất
+            chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+        }
+        
+        // Animation khi cuộn
+        const animateElements = document.querySelectorAll('.animate');
+        
+        function checkScroll() {
+            animateElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.style.animation = 'fadeInUp 0.8s ease forwards';
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', checkScroll);
+        window.addEventListener('load', checkScroll);
+        
+        // Khởi tạo giỏ hàng với một số sản phẩm mẫu
+        document.addEventListener('DOMContentLoaded', () => {
+            // Thêm sản phẩm mẫu vào giỏ hàng
+            cart = [
+                {
+                    id: 1,
+                    name: "Laptop Dell XPS 13",
+                    price: 25990000,
+                    description: "Laptop siêu mỏng nhẹ, màn hình InfinityEdge",
+                    image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+                    quantity: 1
+                },
+                {
+                    id: 4,
+                    name: "Tai nghe Sony WH-1000XM4",
+                    price: 7990000,
+                    description: "Tai nghe chống ồn tốt nhất",
+                    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80",
+                    quantity: 2
+                }
+            ];
+            
+            updateCart();
+            checkScroll();
+        });
+    </script>
+</body>
+</html>
